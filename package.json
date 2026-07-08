@@ -1,0 +1,51 @@
+{
+  "name": "@ineerajrajeev/aios-web-sdk",
+  "version": "0.1.4",
+  "description": "Official Browser SDK for aiOS (https://www.getaios.tech) — structured page export, capability policies, consent-gated extension bridge, and permissioned agent sandbox. Safari + Chrome.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.0",
+    "happy-dom": "^15.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.0"
+  },
+  "keywords": [
+    "aios",
+    "safari-extension",
+    "chrome-extension",
+    "browser-sdk",
+    "ai-agent",
+    "consent",
+    "structured-data"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ineerajrajeev/aios-web-sdk",
+    "directory": "aiOS Node Package Github"
+  },
+  "homepage": "https://www.getaios.tech/developer",
+  "publishConfig": {
+    "access": "public"
+  }
+}
